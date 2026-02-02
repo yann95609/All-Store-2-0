@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vérifiez votre email</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #0a0a0a;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #0a0a0a; padding: 40px 20px;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" style="background-color: #1a1a1a; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.5);">
+          
+          <!-- Header -->
+          <tr>
+            <td style="background: linear-gradient(135deg, #d4a853 0%, #b8860b 100%); padding: 40px 30px; text-align: center;">
+              <h1 style="margin: 0; font-size: 32px; color: #0a0a0a; font-weight: 700;">
+                <span style="color: #0a0a0a;">All</span><span style="color: #1a1a1a;">Store</span>
+              </h1>
+            </td>
+          </tr>
+          
+          <!-- Body -->
+          <tr>
+            <td style="padding: 50px 40px;">
+              <h2 style="margin: 0 0 20px; font-size: 24px; color: #ffffff; font-weight: 600;">
+                Vérifiez votre adresse email
+              </h2>
+              
+              <p style="margin: 0 0 15px; font-size: 16px; color: #b8b8b8; line-height: 1.6;">
+                Bonjour <strong style="color: #d4a853;"><%= firstname %></strong>,
+              </p>
+              
+              <p style="margin: 0 0 25px; font-size: 16px; color: #b8b8b8; line-height: 1.6;">
+                Merci de vous être inscrit sur <strong style="color: #d4a853;">AllStore</strong> ! Pour compléter votre inscription et activer toutes les fonctionnalités de votre compte, veuillez vérifier votre adresse email en cliquant sur le bouton ci-dessous :
+              </p>
+              
+              <!-- Button -->
+              <table width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td align="center" style="padding: 30px 0;">
+                    <a href="<%= verificationUrl %>" style="display: inline-block; padding: 16px 48px; background: linear-gradient(135deg, #d4a853 0%, #b8860b 100%); color: #0a0a0a; text-decoration: none; border-radius: 50px; font-size: 16px; font-weight: 700; box-shadow: 0 4px 16px rgba(212, 168, 83, 0.4);">
+                      ✅ Vérifier mon email
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              
+              <p style="margin: 0 0 15px; font-size: 14px; color: #888888; line-height: 1.6;">
+                Ou copiez-collez ce lien dans votre navigateur :
+              </p>
+              
+              <p style="margin: 0 0 30px; font-size: 13px; color: #d4a853; word-break: break-all; background-color: #0f0f0f; padding: 15px; border-radius: 8px; border-left: 3px solid #d4a853;">
+                <%= verificationUrl %>
+              </p>
+              
+              <div style="background-color: #0f0f0f; border-left: 4px solid #d4a853; padding: 20px; margin: 25px 0; border-radius: 8px;">
+                <p style="margin: 0; font-size: 13px; color: #b8b8b8; line-height: 1.6;">
+                  ⏰ <strong style="color: #ffffff;">Important :</strong> Ce lien expire dans <strong style="color: #d4a853;">24 heures</strong>. Si vous ne l'avez pas demandé, vous pouvez ignorer cet email en toute sécurité.
+                </p>
+              </div>
+              
+              <p style="margin: 0; font-size: 14px; color: #888888; line-height: 1.6;">
+                Besoin d'aide ? Contactez-nous à <a href="mailto:support@allstore.com" style="color: #d4a853; text-decoration: none;">support@allstore.com</a>
+              </p>
+            </td>
+          </tr>
+          
+          <!-- Footer -->
+          <tr>
+            <td style="background-color: #0f0f0f; padding: 30px 40px; text-align: center; border-top: 1px solid #2a2a2a;">
+              <p style="margin: 0 0 10px; font-size: 14px; color: #888888;">
+                <strong style="color: #d4a853;">AllStore</strong> - Votre marketplace premium
+              </p>
+              <p style="margin: 0 0 15px; font-size: 12px; color: #666666;">
+                Ouagadougou, Burkina Faso<br>
+                +226 70 12 34 56
+              </p>
+              <p style="margin: 0; font-size: 11px; color: #555555;">
+                © <%= year %> AllStore. Tous droits réservés.
+              </p>
+            </td>
+          </tr>
+          
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
